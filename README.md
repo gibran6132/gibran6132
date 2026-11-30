@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:22D3EE&height=220&section=header&text=Gibr%C3%A1n%20Ozuna&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Mexico&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6D28D9,100:22D3EE&height=220&section=header&text=Gibran%20Ozuna&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Mexico&descAlignY=58&descSize=18"/>
 
 <a href="https://github.com/gibran6132">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello+World!;Software+Development+Student;Mobile+%26+Backend+Development;Turning+Ideas+Into+Code;Always+Learning+Something+New" alt="Typing SVG"/>

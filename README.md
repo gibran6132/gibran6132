@@ -191,13 +191,18 @@ A desktop management system designed to simplify gym operations through an integ
 
 ---
 
-<!-- ACTIVITY GRAPH -->
 
-## 📈 Contribution Activity
+<!-- CONTRIBUTION ACTIVITY -->
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=gibran6132&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=22D3EE&area=true&area_color=6D28D9&hide_border=true"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
 
 </div>
 
@@ -228,22 +233,6 @@ A desktop management system designed to simplify gym operations through an integ
 <a href="https://gibran6132.github.io/">
 <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-
-</div>
-
----
-
-<!-- SNAKE ANIMATION -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/gibran6132/gibran6132/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
 
 </div>
 

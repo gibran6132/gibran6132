@@ -57,6 +57,7 @@ const gibran = {
 
 ---
 
+
 <!-- TECH STACK -->
 
 ## ⚡ Technologies & Tools
@@ -65,20 +66,36 @@ const gibran = {
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,c,cpp,html,css&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,c,cpp,js&theme=dark" alt="Programming Languages"/>
 
-### Development & Databases
+### Web Development
 
-<img src="https://skillicons.dev/icons?i=androidstudio,postgres,firebase,gradle&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web Development"/>
 
-### Tools & Environments
+### Mobile Development
 
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,gradle&theme=dark" alt="Mobile Development"/>
+
+### Databases & Backend
+
+<img src="https://skillicons.dev/icons?i=firebase,postgres,postman&theme=dark" alt="Databases and Backend"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/REST_API-22D3EE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JDBC-ED8B00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Java_Swing-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+
+### Development Tools & Version Control
+
+<img src="https://skillicons.dev/icons?i=idea,vscode,git,github,githubactions&theme=dark" alt="Development Tools"/>
 
 </div>
 
 ---
-
 <!-- FEATURED PROJECTS -->
 
 ## 🚀 Featured Projects

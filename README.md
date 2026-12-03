@@ -163,19 +163,20 @@ An Android application designed to support chess education, tactical training an
 
 ---
 
+
 <!-- GITHUB STATS -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gibran6132&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github"/>
+<img width="48%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=gibran6132&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github&cache_seconds=21600"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gibran6132&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
+<img width="48%" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gibran6132&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&cache_seconds=21600"/>
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=gibran6132&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A78BFA&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E"/>
+<img width="60%" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=gibran6132&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A78BFA&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E"/>
 
 </div>
 

@@ -30,29 +30,27 @@ I'm a Software Development student from Mexico, passionate about technology, pro
 
 I enjoy developing mobile and desktop applications, working with databases and exploring new technologies to improve my skills.
 
-```javascript
-const gibran = {
-    name: "Gibrán Ozuna Ramos",
-    location: "Mexico",
-    role: "Software Development Student",
+```kotlin
 
-    interests: [
-        "Mobile Development",
+data class Developer(
+    val name: String = "Gibran Ozuna",
+    val location: String = "Mexico",
+    val role: String = "Software Development Student",
+    val languages: List<String> = listOf(
+        "Java", "Kotlin", "C", "C++", "JavaScript"
+    ),
+    val interests: List<String> = listOf(
+        "Android Development",
         "Backend Development",
-        "Desktop Applications",
-        "Database Management",
-        "Software Engineering"
-    ],
-
-    currentlyLearning: [
-        "Software Architecture",
-        "Data Structures",
-        "API Development",
-        "Computer Networks"
-    ],
-
-    philosophy: "Think. Code. Build. Improve."
-};
+        "Software Engineering",
+        "Database Management"
+    ),
+    val projects: List<String> = listOf(
+        "RIAT Academy",
+        "Gymanager"
+    ),
+    val mindset: String = "Always learning, always building."
+)
 ```
 
 ---
@@ -96,6 +94,7 @@ const gibran = {
 </div>
 
 ---
+
 <!-- FEATURED PROJECTS -->
 
 ## 🚀 Featured Projects
@@ -104,31 +103,30 @@ const gibran = {
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">♟️ RIAT Academy</h3>
+<h2 align="center">CERIN</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mobile_Application-0891B2?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_%26_Mobile_Development-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-An Android application designed to support chess education and player development at the Real Instituto Ajedrecístico de Tecámac.
+A software project that integrates web and mobile application development.
 
-**Key features:**
+### Technologies
 
-- Chess education
-- Tactical training
-- Player development
-- Interactive learning
-
-**Technologies:**
-
-<p>
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=kotlin,js,androidstudio&theme=dark"/>
 </p>
 
 <div align="center">
 
-<a href="https://play.google.com/store/apps/details?id=com.riatecamac.riat20">
-<img src="https://img.shields.io/badge/Google_Play-22D3EE?style=for-the-badge&logo=googleplay&logoColor=black"/>
+<a href="https://github.com/gibran6132/CERIN-Web">
+<img src="https://img.shields.io/badge/Web_Repository-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/gibran6132/CERIN-Movil">
+<img src="https://img.shields.io/badge/Mobile_Repository-8B5CF6?style=for-the-badge&logo=android&logoColor=white"/>
 </a>
 
 </div>
@@ -137,32 +135,24 @@ An Android application designed to support chess education and player developmen
 
 <td width="50%" valign="top">
 
-<h3 align="center">🏋️ Gymanager</h3>
+<h2 align="center">♟ RIAT Academy</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Desktop_Application-7C3AED?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mobile_Application-0891B2?style=for-the-badge&logo=android&logoColor=white"/>
 </p>
 
-A desktop management system designed to simplify gym operations through an integrated and user-friendly platform.
+An Android application designed to support chess education, tactical training and player development at the Real Instituto Ajedrecístico de Tecámac.
 
-**Key features:**
+### Technologies
 
-- Customer management
-- Membership management
-- Sales and inventory
-- Revenue tracking
-- PDF report generation
-
-**Technologies:**
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,postgres,idea&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,firebase&theme=dark"/>
 </p>
 
 <div align="center">
 
-<a href="https://github.com/gibran6132/Gymanager">
-<img src="https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://play.google.com/store/apps/details?id=com.riatecamac.riat20">
+<img src="https://img.shields.io/badge/Google_Play-22D3EE?style=for-the-badge&logo=googleplay&logoColor=black"/>
 </a>
 
 </div>
